@@ -1,12 +1,6 @@
 {
  "news": [
   {
-   "title": "🖤 DQRK × FLOKE – COLLAB ANNOUNCEMENT",
-   "text": "DQRK × FLOKE\nTwo Clients. One Vision. 🚀",
-   "image": "https://raw.githubusercontent.com/FlokeClient/Floke-Client/HEAD/news/1797635984532.png",
-   "hidden": false
-  },
-  {
    "title": "🎄 FLOKE CLIENT – CHRISTMAS NEWS 🎅",
    "text": "Die Weihnachtszeit wird auch bei FLOKE besonders! ❄️\n\nWir arbeiten weiterhin fleißig am FLOKE Client und möchten euch passend zu Weihnachten einen kleinen Einblick in das geben, was euch erwartet.\n\n✨ Was euch erwartet:\n\nEin moderner, einzigartiger Launcher\n\nNeues FLOKE-Design\n\nViele spannende Features\n\nEin besonderes Minecraft-Erlebnis\n\nWeitere Sneak Peeks in den kommenden Tagen\n\n🎁 Unser Weihnachtsgeschenk an euch: Wir kommen unserem Release immer näher!\n\nVielen Dank für euren Support und eure Geduld. Das ist erst der Anfang!\n\nMerry Christmas & stay FLOKE! 💙",
    "image": "https://raw.githubusercontent.com/FlokeClient/Floke-Client/HEAD/news/1797611567560.gif",
@@ -20,6 +14,12 @@
   "w-drache": 100,
   "t-sunset": 1
  },
+ "creators": {
+  "821759b3c12b4567ae964f5bd63d9fbd": {
+   "name": "RealFelixYT"
+  }
+ },
+ "users": {},
  "wings": {},
  "bandanas": {},
  "bans": {},
