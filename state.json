@@ -16,7 +16,12 @@
    "note": "Res"
   }
  ],
- "partners": {},
+ "partners": {
+  "821759b3c12b4567ae964f5bd63d9fbd": {
+   "name": "RealFelixYT",
+   "color": "#ad33ff"
+  }
+ },
  "codes": [
   "realfelixyt"
  ]
