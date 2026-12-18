@@ -3,7 +3,9 @@
  "maintenance": false,
  "message": "",
  "rate": 200,
- "prices": {},
+ "prices": {
+  "w-phoenix": 100
+ },
  "bans": {},
  "grants": [
   {
