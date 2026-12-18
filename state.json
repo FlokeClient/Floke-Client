@@ -14,6 +14,7 @@
   "w-drache": 100
  },
  "wings": {},
+ "bandanas": {},
  "bans": {},
  "grants": [
   {
@@ -22,6 +23,13 @@
    "name": "RealFelixYT",
    "amount": 200,
    "note": "Res"
+  },
+  {
+   "id": "4d58b24e01733f2b5526",
+   "uuid": "821759b3c12b4567ae964f5bd63d9fbd",
+   "name": "RealFelixYT",
+   "amount": 600,
+   "note": ""
   }
  ],
  "partners": {},
