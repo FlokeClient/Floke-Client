@@ -39,7 +39,12 @@
    "note": ""
   }
  ],
- "partners": {},
+ "partners": {
+  "722884182a1d46cab22a089b21b2a926": {
+   "name": "DqrkShaperYT",
+   "color": "#5cc8ff"
+  }
+ },
  "codes": [
   "dqrk"
  ]
