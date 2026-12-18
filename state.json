@@ -1,0 +1,19 @@
+{
+ "news": [],
+ "maintenance": false,
+ "message": "",
+ "rate": 200,
+ "prices": {},
+ "bans": {},
+ "grants": [
+  {
+   "id": "2bc0dfbf2fb5f3ae2495",
+   "uuid": "821759b3c12b4567ae964f5bd63d9fbd",
+   "name": "RealFelixYT",
+   "amount": 200,
+   "note": "Res"
+  }
+ ],
+ "partners": {},
+ "codes": []
+}
