@@ -49,10 +49,12 @@
   }
  },
  "wings": {
-  "724e990e79fa4493abb84345dea9fc38": "w-feuervogel"
+  "724e990e79fa4493abb84345dea9fc38": "w-feuervogel",
+  "821759b3c12b4567ae964f5bd63d9fbd": "w-gruen"
  },
  "bandanas": {
-  "724e990e79fa4493abb84345dea9fc38": "b-gold"
+  "724e990e79fa4493abb84345dea9fc38": "b-gold",
+  "821759b3c12b4567ae964f5bd63d9fbd": "b-strick"
  },
  "bans": {},
  "grants": [
