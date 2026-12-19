@@ -74,7 +74,12 @@
    "note": ""
   }
  ],
- "partners": {},
+ "partners": {
+  "c446a008362446c4957964e53f30ccb9": {
+   "name": "RealVortix",
+   "color": "#5cc8ff"
+  }
+ },
  "codes": [
   "dqrk",
   "jonny"
