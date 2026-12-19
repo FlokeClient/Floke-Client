@@ -48,8 +48,12 @@
    "name": "DqrkShaperYT"
   }
  },
- "wings": {},
- "bandanas": {},
+ "wings": {
+  "724e990e79fa4493abb84345dea9fc38": "w-feuervogel"
+ },
+ "bandanas": {
+  "724e990e79fa4493abb84345dea9fc38": "b-gold"
+ },
  "bans": {},
  "grants": [
   {
