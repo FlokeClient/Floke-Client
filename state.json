@@ -1,16 +1,10 @@
 {
  "news": [
   {
-   "title": "🎄 FLOKE CLIENT – Christmas Special 2026 | Winter Magic",
-   "text": "",
-   "image": "https://raw.githubusercontent.com/FlokeClient/Floke-Client/HEAD/news/1797711341715.gif",
-   "hidden": false
-  },
-  {
    "title": "🎄 FLOKE CLIENT – CHRISTMAS NEWS 🎅",
    "text": "Die Weihnachtszeit wird auch bei FLOKE besonders! ❄️\n\nWir arbeiten weiterhin fleißig am FLOKE Client und möchten euch passend zu Weihnachten einen kleinen Einblick in das geben, was euch erwartet.\n\n✨ Was euch erwartet:\n\nEin moderner, einzigartiger Launcher\n\nNeues FLOKE-Design\n\nViele spannende Features\n\nEin besonderes Minecraft-Erlebnis\n\nWeitere Sneak Peeks in den kommenden Tagen\n\n🎁 Unser Weihnachtsgeschenk an euch: Wir kommen unserem Release immer näher!\n\nVielen Dank für euren Support und eure Geduld. Das ist erst der Anfang!\n\nMerry Christmas & stay FLOKE! 💙",
    "image": "https://raw.githubusercontent.com/FlokeClient/Floke-Client/HEAD/news/1797611567560.gif",
-   "hidden": false
+   "hidden": true
   }
  ],
  "maintenance": false,
