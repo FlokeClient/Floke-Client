@@ -14,6 +14,12 @@
   "w-himmel": 20010,
   "w-klingen": 40010
  },
+ "pets": {
+  "821759b3c12b4567ae964f5bd63d9fbd": {
+   "type": "hund",
+   "name": "Bobby"
+  }
+ },
  "links": [],
  "banner": {
   "on": false,
@@ -50,11 +56,11 @@
  },
  "wings": {
   "724e990e79fa4493abb84345dea9fc38": "w-feuervogel",
-  "821759b3c12b4567ae964f5bd63d9fbd": "w-gruen"
+  "821759b3c12b4567ae964f5bd63d9fbd": "w-fledermaus"
  },
  "bandanas": {
   "724e990e79fa4493abb84345dea9fc38": "b-gold",
-  "821759b3c12b4567ae964f5bd63d9fbd": "b-strick"
+  "821759b3c12b4567ae964f5bd63d9fbd": "b-regenlauf"
  },
  "bans": {},
  "grants": [
