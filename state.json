@@ -1,5 +1,12 @@
 {
- "news": [],
+ "news": [
+  {
+   "title": "🎄 FLOKE CLIENT – Christmas Special 2026 | Winter Magic",
+   "text": "🎄 FLOKE CLIENT – Christmas Special 2026 | Winter Magic",
+   "image": "https://raw.githubusercontent.com/FlokeClient/Floke-Client/HEAD/news/1797713364166.gif",
+   "hidden": false
+  }
+ ],
  "maintenance": false,
  "message": "",
  "rate": 200,
