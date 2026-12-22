@@ -37,15 +37,7 @@
   }
  },
  "minis": {},
- "links": [
-  {
-   "id": "1u5gksqw",
-   "label": "Discord",
-   "url": "https://discord.gg/AahhDAmHt",
-   "where": "home",
-   "on": true
-  }
- ],
+ "links": [],
  "banner": {
   "on": false,
   "text": "",
@@ -55,7 +47,11 @@
  "navHide": [],
  "design": {},
  "lines": {},
- "admins": {},
+ "admins": {
+  "c446a008362446c4957964e53f30ccb9": {
+   "name": "RealVortix"
+  }
+ },
  "plus": {
   "821759b3c12b4567ae964f5bd63d9fbd": {
    "name": "RealFelixYT"
