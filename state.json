@@ -37,7 +37,15 @@
   }
  },
  "minis": {},
- "links": [],
+ "links": [
+  {
+   "id": "1u5gksqw",
+   "label": "Discord",
+   "url": "https://discord.gg/AahhDAmHt",
+   "where": "home",
+   "on": true
+  }
+ ],
  "banner": {
   "on": false,
   "text": "",
